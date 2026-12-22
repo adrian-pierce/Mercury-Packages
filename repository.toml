@@ -1,1 +1,9 @@
+[[acl]]
+version = "2.4.0"
+release = 1
+sha256 = "16e70cf5d9c2bd619da93a6cfea3ae29dcc5ebc96689f59e8faa5b257cdd0659"
 
+[[bash]]
+version = "5.3.20"
+release = 1
+sha256 = "e358950ec5901d2fbb8eab9f3527668b602216daefecc93feb1004a09c6608f9"
