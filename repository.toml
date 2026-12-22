@@ -11,7 +11,7 @@ sha256 = "e358950ec5901d2fbb8eab9f3527668b602216daefecc93feb1004a09c6608f9"
 [[glibc]]
 version = "2.44"
 release = 2
-sha256 = "eba6bd2a0767f789b3ac3b266960df3791c1d8f7f74691aeb114de067221138e"
+sha256 = "96f7503686eefb1e3f244bfa667ade25ba30f8b2688c87b7d9340ab369840c0e"
 
 [[ncurses]]
 version = "6.6"
