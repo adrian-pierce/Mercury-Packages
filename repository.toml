@@ -35,8 +35,8 @@ sha256 = "d019bf5e9f88e7e09009f1425f6b96551e12844c8cf51e709afd704556f7e271"
 
 [[sed]]
 version = "4.10"
-release = 1
-sha256 = "ed88f61422f331baff7e5b505b959ac71e6c1534c5adfd034c2cd4794c1c56df"
+release = 2
+sha256 = "a8aa4e7717f69720679ce5b573399a2dc7dfd75830378ac6e713deb43102c6c1"
 
 [[selinux]]
 version = "3.12.1"
