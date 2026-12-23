@@ -13,6 +13,11 @@ version = "5.3.20"
 release = 2
 sha256 = "13deba2b201f022ebbf667ffce17e87f0f8509f6607947ecead6bd68a27d2115"
 
+[[busybox-mkinitcpio]]
+version = "1.36.1"
+release = 1
+sha256 = "ad8618bcc5aa54a0bb31670bde213c4ea1508a68c03ca3ba860818196f8bf693"
+
 [[glibc]]
 version = "2.44"
 release = 2
