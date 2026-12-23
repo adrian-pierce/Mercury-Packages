@@ -23,11 +23,6 @@ version = "2.44"
 release = 2
 sha256 = "96f7503686eefb1e3f244bfa667ade25ba30f8b2688c87b7d9340ab369840c0e"
 
-[[libsepol]]
-version = "3.12.1"
-release = 1
-sha256 = "b50d636689347a302632ce0bf76309eb8c9b80651546cc318b1210fdcc1d1db8"
-
 [[ncurses]]
 version = "6.6"
 release = 1
