@@ -28,6 +28,11 @@ version = "6.6"
 release = 1
 sha256 = "cd705e223a2bd158969dc674f88528185e5a617022c44d7a0c47f65d12920f41"
 
+[[pcre2]]
+version = "10.50"
+release = 1
+sha256 = "d019bf5e9f88e7e09009f1425f6b96551e12844c8cf51e709afd704556f7e271"
+
 [[sed]]
 version = "4.10"
 release = 1
