@@ -3,6 +3,11 @@ version = "2.4.0"
 release = 1
 sha256 = "16e70cf5d9c2bd619da93a6cfea3ae29dcc5ebc96689f59e8faa5b257cdd0659"
 
+[[attr]]
+version = "2.6.0"
+release = 1
+sha256 = "156ca608fdb3fd39bfa1d7b4011a4737de2a8e9a619f7f25bf0b7842018a6d65"
+
 [[bash]]
 version = "5.3.20"
 release = 2
