@@ -23,6 +23,11 @@ version = "9.12"
 release = 1
 sha256 = "05d0a1c4e3eac8339526a726ba43fd357bb28cb85e647f2be38f833893aefba0"
 
+[[filesystem]]
+version = "24.12.2026"
+release = 1
+sha256 = "0ea1dba0529c429f99c65596f669ce1c80a38cf237c04c3a315784ddcdac006f"
+
 [[gawk]]
 version = "5.4.2"
 release = 1
