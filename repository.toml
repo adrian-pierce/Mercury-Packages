@@ -10,8 +10,8 @@ sha256 = "e555193bb331b55bd90658f78044c8a99a3e7b20d5fba4a9300ac22a1d6fbb1f"
 
 [[bash]]
 version = "5.3.20"
-release = 2
-sha256 = "13deba2b201f022ebbf667ffce17e87f0f8509f6607947ecead6bd68a27d2115"
+release = 3
+sha256 = "625dfcde9e5ace621b979a83ff74f5ca55eba14ea8657d18db81f762853717ad"
 
 [[busybox-mkinitcpio]]
 version = "1.36.1"
