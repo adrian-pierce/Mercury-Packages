@@ -40,8 +40,8 @@ sha256 = "3b6ba52075d73efc31e48702eb28a75663ef45898be23c354fe46e4331e23f24"
 
 [[libcap]]
 version = "2.78"
-release = 1
-sha256 = "118fb45906a6e689c839c0eb460a992e68d10882f98f85b063c30d257ddac799"
+release = 2
+sha256 = "fad7e8adfecebde2fbc8946c2abae96581715ee463e4516dad41e7ea05701c37"
 
 [[linux]]
 version = "7.3.10"
