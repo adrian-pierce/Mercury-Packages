@@ -5,8 +5,8 @@ sha256 = "dd3fd7a5614c6c14390ef1f966bb0bf062d3528b2be488157c04c619b68f6d46"
 
 [[attr]]
 version = "2.6.0"
-release = 2
-sha256 = "ac4e4aa7ce9581b4e2a5cb7f92b260d5eb1843de9ab28bee902da55cb4148287"
+release = 3
+sha256 = "e555193bb331b55bd90658f78044c8a99a3e7b20d5fba4a9300ac22a1d6fbb1f"
 
 [[bash]]
 version = "5.3.20"
