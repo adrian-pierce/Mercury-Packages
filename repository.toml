@@ -18,6 +18,11 @@ version = "1.36.1"
 release = 1
 sha256 = "ad8618bcc5aa54a0bb31670bde213c4ea1508a68c03ca3ba860818196f8bf693"
 
+[[gawk]]
+version = "5.4.2"
+release = 1
+sha256 = "12a9e7af6544cbcf4885b4760a8a19efb56ea73354da92c42c428119d4bff9af"
+
 [[glibc]]
 version = "2.44"
 release = 2
