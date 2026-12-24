@@ -35,8 +35,8 @@ sha256 = "9ec32862559a870edbe48b1b662d9d44cd0ab2df1e6b5968494882f49909e918"
 
 [[glibc]]
 version = "2.44"
-release = 2
-sha256 = "96f7503686eefb1e3f244bfa667ade25ba30f8b2688c87b7d9340ab369840c0e"
+release = 3
+sha256 = "3b6ba52075d73efc31e48702eb28a75663ef45898be23c354fe46e4331e23f24"
 
 [[libcap]]
 version = "2.78"
