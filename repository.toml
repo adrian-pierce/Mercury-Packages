@@ -55,8 +55,8 @@ sha256 = "fa5e9a0ac037b2fce8a0dc0e4931d21cb49fb9d554e6665275392ebcbf077ab0"
 
 [[ncurses]]
 version = "6.6"
-release = 1
-sha256 = "cd705e223a2bd158969dc674f88528185e5a617022c44d7a0c47f65d12920f41"
+release = 2
+sha256 = "206ccd4c942c63a00b74f56a0dff7624833cc2fe5910ffa6bba0b040229120d1"
 
 [[pcre2]]
 version = "10.50"
