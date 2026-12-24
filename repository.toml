@@ -28,6 +28,11 @@ version = "2.44"
 release = 2
 sha256 = "96f7503686eefb1e3f244bfa667ade25ba30f8b2688c87b7d9340ab369840c0e"
 
+[[libcap]]
+version = "2.78"
+release = 1
+sha256 = "118fb45906a6e689c839c0eb460a992e68d10882f98f85b063c30d257ddac799"
+
 [[linux]]
 version = "7.3.10"
 release = 1
