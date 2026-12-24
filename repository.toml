@@ -20,8 +20,8 @@ sha256 = "a5f8cafb702a62905cb3dd26a8273ad59f7703d627fa6a3b88907b1f53a31769"
 
 [[coreutils]]
 version = "9.12"
-release = 1
-sha256 = "05d0a1c4e3eac8339526a726ba43fd357bb28cb85e647f2be38f833893aefba0"
+release = 2
+sha256 = "fe69536bfc07d438f8535ad4e8298f7a1663321d7818e03e2dc2b07047358f34"
 
 [[filesystem]]
 version = "24.12.2026"
