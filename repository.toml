@@ -1,6 +1,6 @@
 [[acl]]
 version = "2.4.0"
-release = 2
+release = 3
 sha256 = "2de2d8fc66fe63c40e4dbe97b6d7583d6a1ad407f1a1c8cd74e7ff81e1e000a3"
 
 [[attr]]
