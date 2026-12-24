@@ -60,8 +60,8 @@ sha256 = "206ccd4c942c63a00b74f56a0dff7624833cc2fe5910ffa6bba0b040229120d1"
 
 [[pcre2]]
 version = "10.50"
-release = 1
-sha256 = "d019bf5e9f88e7e09009f1425f6b96551e12844c8cf51e709afd704556f7e271"
+release = 2
+sha256 = "1606cc8c7f5bc0d042b014147f9dd351fb15c42f280a6c11c9afcc3b441e1aa0"
 
 [[sed]]
 version = "4.10"
