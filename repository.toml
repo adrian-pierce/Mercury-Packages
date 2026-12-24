@@ -23,6 +23,11 @@ version = "2.44"
 release = 2
 sha256 = "96f7503686eefb1e3f244bfa667ade25ba30f8b2688c87b7d9340ab369840c0e"
 
+[[linux]]
+version = "7.3.10"
+release = 1
+sha256 = "e2e1bcb685f6bab204894a267621a59dc4e41ad1ed98d9d9234fbc82f9b13cc0"
+
 [[ncurses]]
 version = "6.6"
 release = 1
