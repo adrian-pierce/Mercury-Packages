@@ -18,6 +18,11 @@ version = "1.36.1"
 release = 1
 sha256 = "ad8618bcc5aa54a0bb31670bde213c4ea1508a68c03ca3ba860818196f8bf693"
 
+[[coreutils]]
+version = "9.12"
+release = 1
+sha256 = "05d0a1c4e3eac8339526a726ba43fd357bb28cb85e647f2be38f833893aefba0"
+
 [[gawk]]
 version = "5.4.2"
 release = 1
