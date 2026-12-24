@@ -28,6 +28,11 @@ version = "7.3.10"
 release = 1
 sha256 = "e2e1bcb685f6bab204894a267621a59dc4e41ad1ed98d9d9234fbc82f9b13cc0"
 
+[[linux-firmware]]
+version = "20261222"
+release = 1
+sha256 = "fa5e9a0ac037b2fce8a0dc0e4931d21cb49fb9d554e6665275392ebcbf077ab0"
+
 [[ncurses]]
 version = "6.6"
 release = 1
